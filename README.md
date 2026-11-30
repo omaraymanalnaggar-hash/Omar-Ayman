@@ -21,3 +21,8 @@ Currently learning more about Cybersecurity and Backend Development.
 - Web Development
 - Cybersecurity
 -
+### 📬 Contact
+
+- 📧 Email: omaraymanalnaggar@gmail.com
+- 📍 Location: Istanbul, Türkiye
+-
